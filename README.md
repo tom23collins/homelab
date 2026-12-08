@@ -6,20 +6,24 @@ A personal homelabbing project focused on digital privacy, data ownership, self-
 
 ### Digital Privacy
 - [ ] DeGoogle my digital life and reduce reliance on commercial cloud services.
-- [ ] Establish private email with unique aliases for online accounts.
-- [ ] Implement locally controlled password management.
+- [x] Establish custom domain-based email infrastructure.
+- [ ] Implement unique email aliases for online accounts.
+- [x] Implement locally controlled password management.
 - [ ] Reduce my digital footprint and improve personal cybersecurity.
 
 ### Data Security and Recovery
-- [ ] Establish encrypted offline backups of my personal data and workstations.
+- [x] Implement workstation storage encryption.
+- [ ] Establish encrypted offline backups.
 - [ ] Implement a 3-2-1 backup strategy.
 - [ ] Create an emergency disaster recovery plan.
 - [ ] Regularly verify backup integrity and test data restoration.
 
 ### Self-Hosted Infrastructure
-- [ ] Build a personal HomeLab server.
+- [x] Establish a virtualised development environment.
+- [x] Implement containerised application hosting.
+- [ ] Build a dedicated HomeLab server.
 - [ ] Develop a self-hosted alternative to Dropbox.
-- [ ] Establish a private photo and video management service.
+- [x] Deploy a private photo and video management prototype.
 - [ ] Implement secure remote access.
 - [ ] Automate infrastructure management and optimise energy consumption.
 
@@ -27,14 +31,21 @@ A personal homelabbing project focused on digital privacy, data ownership, self-
 
 - Privacy by design.
 - Data ownership and independence.
-- Open-source software where possible.
+- Open-source software and open standards.
 - Security by default.
 - Reliability and recoverability.
 - Energy efficiency.
 - Minimal vendor lock-in.
+- Simplicity and maintainability.
 
 ## Project Status
 
-In active development.
+**In active development.**
 
-This repository will document the planning, implementation, configuration and ongoing maintenance of my personal HomeLab infrastructure.
+Initial email infrastructure, local password management and a virtualised development environment have been established. A self-hosted photo and video management prototype has been successfully deployed.
+
+The next phase focuses on dedicated server infrastructure, secure remote access, redundant storage and disaster recovery.
+
+## Documentation
+
+This repository documents the planning, implementation, configuration and ongoing maintenance of the project. All documentation will exclude personal information, credentials and sensitive infrastructure details.
